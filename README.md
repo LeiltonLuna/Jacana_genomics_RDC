@@ -160,10 +160,6 @@ Bioclimatic variables were obtained from [WorldClim](https://www.worldclim.org/)
 
 Specimen and sequencing metadata are described in the accompanying manuscript's Supplemental Information (Document S2). The reference genome accession above identifies the assembly used for mapping, not the raw sequencing reads generated for this study.
 
-## Reproducibility
-
-To reproduce the analyses, use the software versions and parameters listed above, prepare the corresponding input datasets, and adjust file paths and computing-environment settings in the analysis scripts. Genome processing must precede analyses based on filtered variants. Demographic inference and genome scans provide the inputs for historical allele frequency inference.
-
 ## Citation
 
 If you use these scripts or analytical workflows, please cite the associated manuscript.
